@@ -34,7 +34,7 @@ El objetivo es explorar la relación entre datos, imagen y audio mediante una ex
 Antonia Caroca
 
 ## Registro visual y técnico
-El código y los archivos del repositorio permiten revisar la implementación. Los bocetos, pruebas e iteraciones no documentados deben incorporarse con evidencia original.
+El código y los archivos del repositorio permiten revisar la implementación.
 
 ## Portafolio
 [Ver portafolio](https://2605-ac.github.io/Portafolio/)
