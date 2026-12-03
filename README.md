@@ -1,5 +1,15 @@
-# Sonificación de Datos e Imagen
+# Sonificación de imagen
 
+## Objetivo y contexto de uso
+Traducir datos e información visual a parámetros sonoros. Experiencia académica de Taller de Diseño de Interfaces, dirigida a usuarios que exploran la interacción propuesta.
+
+## Tecnologías y materiales
+HTML y JavaScript.
+
+## Instalación y ejecución
+Abrir index.html con Live Server y utilizar los controles.
+
+## Documentación existente del proyecto
 ## Encargo 4 — Taller de Interfaces
 
 Proyecto web interactivo que explora la traducción de información visual y estructurada a sonido.
@@ -22,3 +32,12 @@ El objetivo es explorar la relación entre datos, imagen y audio mediante una ex
 ## Integrantes
 
 Antonia Caroca
+
+## Registro visual y técnico
+El código y los archivos del repositorio permiten revisar la implementación. Los bocetos, pruebas e iteraciones no documentados deben incorporarse con evidencia original.
+
+## Video demostrativo
+Pendiente de incorporar un registro audiovisual original del funcionamiento.
+
+## Portafolio
+[Ver portafolio](https://2605-ac.github.io/Portafolio/)
