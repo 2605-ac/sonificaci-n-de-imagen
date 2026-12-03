@@ -38,3 +38,7 @@ El código y los archivos del repositorio permiten revisar la implementación.
 
 ## Portafolio
 [Ver portafolio](https://2605-ac.github.io/Portafolio/)
+
+## Video demostrativo
+
+[Ver demostración de Sonificación de imagen](https://youtube.com/shorts/w8o-XU-igqs?si=XPZfvCP4kLC-8NI7)
